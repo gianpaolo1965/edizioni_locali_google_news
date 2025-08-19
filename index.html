@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google News - Edizioni Locali</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+    }
+    h1 {
+      margin: 20px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 500px;
+      margin: auto;
+    }
+    .country {
+      background: white;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      transition: transform 0.2s;
+      text-decoration: none;
+      color: black;
+    }
+    .country:hover {
+      transform: scale(1.05);
+    }
+    img {
+      width: 100px;
+      border-radius: 10px;
+    }
+    p {
+      margin: 10px 0 0;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Google News - Edizioni Locali</h1>
+  <div class="grid">
+    <a class="country" href="https://news.google.com/?hl=it&gl=IT&ceid=IT:it">
+      <img src="https://flagcdn.com/w80/it.png" alt="Italia">
+      <p>Italia</p>
+    </a>
+    <a class="country" href="https://news.google.com/?hl=en-GB&gl=GB&ceid=GB:en">
+      <img src="https://flagcdn.com/w80/gb.png" alt="Regno Unito">
+      <p>UK</p>
+    </a>
+    <a class="country" href="https://news.google.com/?hl=ro&gl=RO&ceid=RO:ro">
+      <img src="https://flagcdn.com/w80/ro.png" alt="Romania">
+      <p>Romania</p>
+    </a>
+    <a class="country" href="https://news.google.com/?hl=fr&gl=FR&ceid=FR:fr">
+      <img src="https://flagcdn.com/w80/fr.png" alt="Francia">
+      <p>Francia</p>
+    </a>
+    <a class="country" href="https://news.google.com/?hl=en-US&gl=US&ceid=US:en">
+      <img src="https://flagcdn.com/w80/us.png" alt="USA">
+      <p>USA</p>
+    </a>
+    <a class="country" href="https://news.google.com/?hl=fr&gl=CA&ceid=CA:fr">
+      <img src="https://flagcdn.com/w80/ca.png" alt="Canada">
+      <p>Canada (FR)</p>
+    </a>
+  </div>
+</body>
+</html>
